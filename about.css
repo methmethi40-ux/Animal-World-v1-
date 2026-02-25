@@ -1,0 +1,387 @@
+*{
+    box-sizing: border-box;
+}
+
+body{
+    padding: 0px;
+    margin: 0px;
+    background-color: hsl(0, 0%, 100%);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.navbar ul{
+    list-style: none;
+    margin: 0px;
+    padding:0px;
+    text-align: center;
+}
+
+.about-header{
+    text-align: center;
+    padding: 40px;
+    font-family: "Josefin Sans";
+}
+
+.about-section{
+    background-color: hsl(0, 33%, 88%);
+    padding: 25px;
+    margin: 30px auto;
+    max-width: 700px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    font-family: "Josefin Sans";
+}
+
+.cont h2{
+    text-align: center;
+    font-size: 17px;
+}
+
+.cont p{
+    font-family: "Josefin Sans";
+    font-size: 13px;
+}
+
+.about-section p{
+    font-family: "Dancing Script";
+    font-size: 18px;
+}
+
+.navbar button{
+    padding:7px;
+    font-size: 15px;
+    font-family: sans-serif;
+    border: none;
+    color: hsl(0, 0%, 0%);
+    background-color:  hsl(350, 52%, 67%);
+}
+
+.navbar a{
+    text-decoration: none;
+}
+
+.navbar a:visited{
+    color: black;
+}
+
+.navbar a:link{
+    color:black;
+}
+
+#mostpop{
+    text-align: center;
+    color: hsl(178, 88%, 46%);
+    font-family: "Open Sans";
+    text-shadow: 3px 3px 5px violet , 3px 3px 4px purple;
+}
+
+.navbar  li{
+    padding:15px;
+    display: inline-block;
+    text-align: center;
+}
+
+.animals img{
+    width: 300px;
+    height:200px;
+    padding:5px;
+    border-radius: 25px;
+}
+
+.animals h4{
+    text-align: center;
+    color: aqua;
+}
+
+.vidbox{
+    width:400px;
+    height: 350px;
+    border-radius: 10px;
+    margin-bottom: 100px;
+    margin-left: 100px;
+    margin-top: 50px;
+    background-color:hsl(105, 56%, 72%);
+}
+
+
+.dancing-script-<uniquifier> {
+  font-family: "Dancing Script", cursive;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+}
+
+
+.josefin-sans-<uniquifier> {
+  font-family: "Josefin Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+}
+
+.reenie-beanie-regular {
+  font-family: "Reenie Beanie", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.open-sans-<uniquifier> {
+  font-family: "Open Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+}
+
+.pacifico-regular {
+  font-family: "Pacifico", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+.vidbox p{
+    font-family:"Josefin Sans";
+    padding: 5px;
+    color: hsl(93, 97%, 29%);
+}
+
+.vidbox h5{
+    font-size: 40px;
+    margin-bottom: 0px;
+    padding:10px;
+    font-family:"Dancing Script";
+    color: hsl(90, 100%, 59%);
+}
+
+.vidbox img{
+    padding:10px;
+    width: 225px;
+    height: 250px;
+    float:right;
+    border-left: 6px double hsla(39, 92%, 48%, 0.966);
+    border-bottom: 6px double hsla(39, 92%, 48%, 0.966);
+    border-radius: 15px;
+}
+
+.vidbox button{
+    margin-top: 25px;
+    margin-left: 15px;
+    display: inline;
+    border-radius: 10px;
+    font-size: 20px;
+    padding: 8px;
+    color: hsl(97, 100%, 25%);
+    border: none;
+    background-color: hsl(86, 85%, 58%);
+}
+
+.vidbox button:hover{
+    cursor: pointer;
+    background-color: hsl(86, 87%, 47%);
+}
+
+
+.header h1{
+  margin: 0px;
+  float: none;
+  margin-bottom: 5px;
+}
+
+.header {
+      font-family: "Josefin Sans";
+    color: white;
+    display: flex;
+    width: 100%;
+    height:400px;
+    flex-direction: column;  
+    align-items: center;
+    justify-content: center;
+    text-align: center;  
+}
+
+.header p{
+    font-family: "Pacifico";
+}
+
+.fav{
+    margin-top: 30px;
+}
+
+.fav h2{
+    text-align: center;
+    font-family: "Josefin Sans";
+    color: rgb(26, 25, 25);
+}
+
+#favp{
+    font-family: "Josefin Sans";
+    font-size: 18px;
+    color: hsl(0, 0%, 40%);
+    max-width: 600px;
+    margin: 0 auto;
+    text-align: center;
+    line-height: 1.6;
+}
+
+.type1 {
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-image: url(images/mammals.jpg);
+    background-repeat: no-repeat;
+    display: flex;
+    width: 80%;
+    height:300px;
+    margin-bottom: 100px;
+    margin: 100px auto;
+}
+
+.type1 p{
+    text-align: center;
+    font-family: "Josefin Sans";
+}
+
+.type1 button{
+    border: none;
+    border-radius: 10px;
+    padding: 10px;
+    font-weight: bold;
+    background-color: pink;
+}
+
+.type1, .type2, .type3, .type4 {
+    background-size: cover;       
+    background-repeat: no-repeat; 
+    background-position: center;  
+}
+
+.type1 button:hover{
+    background-color: hsl(350, 100%, 81%);
+}
+
+.type2 button:hover{
+    background-color: hsl(350, 100%, 81%);
+}
+
+
+.type3 button:hover{
+    background-color: hsl(350, 100%, 81%);
+}
+
+
+.type4 button:hover{
+    background-color: hsl(350, 100%, 81%);
+}
+
+
+.type2 {
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    background-image: url(images/birds.jpg);
+    width: 80%;
+    margin-bottom: 100px;
+    height:300px;
+    margin: 100px auto;
+}
+
+.type2 p{
+    text-align: center;
+    font-family: "Josefin Sans";
+}
+
+.type2 button{
+    border: none;
+    font-weight: bold;
+    border-radius: 10px;
+    padding: 10px;
+    background-color: pink;
+}
+
+.type3 {
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    width: 80%;
+    background-image: url(images/reptiles.jpg);
+    margin-bottom: 100px;
+    height:300px;
+    margin: 100px auto;
+}
+
+.type3 p{
+    text-align: center;
+    font-family: "Josefin Sans";
+}
+
+.type3 button{
+    border: none;
+     font-weight: bold;
+
+    border-radius: 10px;
+    padding: 10px;
+    background-color: pink;
+}
+
+.type4 {
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    width: 80%;
+    background-image: url(images/fish.jpg);
+    margin-bottom: 100px;
+    height:300px;
+    margin: 100px auto;
+}
+
+.type4 p{
+    text-align: center;
+    font-family: "Josefin Sans";
+}
+
+.type4 button{
+    border: none;
+     font-weight: bold;
+    border-radius: 10px;
+    padding: 10px;
+    background-color: pink;
+}
+
+#mainh{
+    text-align: center;
+    font-size: 15px;
+    padding: 10px;
+    margin-top: 0px;
+    background-color: hsl(350, 52%, 67%);
+     font-family: "Josefin Sans";
+
+}
+
+.header{
+    background-image: url(images/background.png);
+    margin-top: 0px;
+}
+
+#last{
+    text-align: center;
+    font-family: "Josefin Sans";
+}
+
+.navbar{
+    background-color:hsl(350, 52%, 67%);
+}
+
+.navbar button{
+    font-family: "Josefin Sans";
+}
+
+.navbar button:hover{
+    text-decoration: underline;
+    font-family:"Open Sans";
+    transform: scaleY(1.1);
+}
